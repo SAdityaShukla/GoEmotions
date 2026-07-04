@@ -244,7 +244,6 @@ with open("go_emotions_model.pkl", "rb") as f:
 | Serialisation | pickle (stdlib) |
 | Training environment | Google Colab |
 
----
 
 ## Acknowledgements
 
