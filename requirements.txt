@@ -1,0 +1,8 @@
+#Core ML & Data
+scikit-learn==1.6.1       
+numpy==1.26.4              
+pandas==2.2.2              
+#Streamlit GUI
+streamlit==1.35.0         
+plotly==5.22.0            
+matplotlib==3.9.0          
